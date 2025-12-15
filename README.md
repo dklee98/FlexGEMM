@@ -113,4 +113,4 @@ We appreciate all contributors who help improve this project!
 
 ## 📜 License
 
-This project is released under the [MIT License](LICENSE). 
+This project is released under the [MIT License](LICENSE).  
